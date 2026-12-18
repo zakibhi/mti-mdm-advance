@@ -45,7 +45,7 @@ public class Store {
    jdbc.update("insert into mdm.app_user(username,password_hash,full_name,role_id) values('viewer',?,'Report Viewer',?)",Crypto.hashPassword("viewer123"),view);
   }
   if(one("select id from mdm.hierarchy_node limit 1")==null){
-   long disco=insert("insert into mdm.hierarchy_node(level,code,name) values('DISCO','DISCO-01','Demo DISCO')");
+   long disco=insert("insert into mdm.hierarchy_node(level,code,name) values('DISCO','DISCO-01','DISCO')");
    long circle=insert("insert into mdm.hierarchy_node(parent_id,level,code,name) values(?,'CIRCLE','CIR-01','Lahore Circle')",disco);
    long div=insert("insert into mdm.hierarchy_node(parent_id,level,code,name) values(?,'DIVISION','DIV-01','City Division')",circle);
    long sub=insert("insert into mdm.hierarchy_node(parent_id,level,code,name) values(?,'SUBDIVISION','SUB-01','Central Subdivision')",div);
@@ -55,18 +55,21 @@ public class Store {
    long pmt1=insert("insert into mdm.pmt(code,name,hierarchy_node_id,capacity_kva,installed_kva) values('PMT-001','PMT Alpha',?,200,145)",feeder);
    long pmt2=insert("insert into mdm.pmt(code,name,hierarchy_node_id,capacity_kva,installed_kva) values('PMT-002','PMT Beta',?,100,82)",feeder2);
    String[][] meters={
-    {"3612345678","MTI DDS-60","MicroTech","36","DDS-60","SIM-3P","3","false"},
-    {"3998900001","PEL Net Meter","PEL","39","DDS-60","NET-60","3","true"},
-    {"4099000012","SBL DDS-50 HT","SBL","40","DDS-50","HT-50","3","false"},
-    {"3799000034","KBK Single Phase","KBK","37","DDS-65","SP-65","1","false"},
-    {"3899000056","Escorts APMS","Escorts","38","APMS","APMS-1","3","false"},
-    {"3599000078","CTI Prepaid","CTI","35","DDS-60","PRE-60","3","false"}};
+    {"3699900001","MicroTech R326-C3 — Poly Phase Static (CT+PT)","MicroTech","36","DDS-50","R326-C3","3","false"},
+    {"3699900002","MicroTech R421 — Poly Phase Static (CT)","MicroTech","36","DDS-50","R421","3","false"},
+    {"3698900003","MicroTech R326 — Poly Phase Smart","MicroTech","36","DDS-60","R326","3","false"},
+    {"3698900004","MicroTech R326-V3B — Bi-Directional Net Metering","MicroTech","36","DDS-60","R326-V3B","3","true"},
+    {"3697900005","MicroTech R-283 — Single Phase Smart","MicroTech","36","DDS-65","R-283","1","false"},
+    {"3698900006","MicroTech T421 — Poly Phase Smart (AMI)","MicroTech","36","DDS-98","T421","3","false"},
+    {"3697900007","MicroTech R-283 — Single Phase Smart Prepaid","MicroTech","36","DDS-65","R-283-PREPAID","1","false"},
+    {"3699900008","MicroTech APMS — Transformer Monitor","MicroTech","36","DDS-50","APMS","3","false"},
+    {"3698900009","MicroTech T411 — Poly Phase Smart","MicroTech","36","DDS-60","T411","3","false"},
+    {"3697900010","MicroTech R283 — Single Phase Static","MicroTech","36","DDS-65","R283","1","false"}};
    Random rnd=new Random(42);
    for(int i=0;i<meters.length;i++){
-    long cust=insert("insert into mdm.customer(reference_no,name,address,phone,hierarchy_node_id,connection_type,sanctioned_load_kw) values(?,?,?,?,?,?,?)",
       "REF-100"+(i+1),"Consumer "+(i+1),"Street "+(i+1)+", Lahore","0300123456"+i,i%2==0?feeder:feeder2,i==2?"HT":"LT",5+i*3);
     long meter=insert("insert into mdm.meter(msn,global_device_id,customer_id,pmt_id,hierarchy_node_id,manufacturer,manufacturer_code,meter_type,dds_type,model,phase,bidirectional,sim_number,status,relay_status,live_status,last_communication,installed_at) values(?,?,?,?,?,?,?,?,?,?,?,?,?,'ACTIVE','ON','LIVE',now(),current_date)",
-      meters[i][0],meters[i][0],cust,i%2==0?pmt1:pmt2,i%2==0?feeder:feeder2,meters[i][2],Integer.parseInt(meters[i][3]),meters[i][1],meters[i][4],meters[i][5],Integer.parseInt(meters[i][6]),Boolean.parseBoolean(meters[i][7]),"0300111000"+i);
+      meters[i][0],meters[i][0],null,i%2==0?pmt1:pmt2,i%2==0?feeder:feeder2,meters[i][2],Integer.parseInt(meters[i][3]),meters[i][1],meters[i][4],meters[i][5],Integer.parseInt(meters[i][6]),Boolean.parseBoolean(meters[i][7]),"0300111000"+i);
     double energy=12000+i*1500;
     for(int d=29;d>=0;d--){
      energy+=18+rnd.nextDouble()*30;
