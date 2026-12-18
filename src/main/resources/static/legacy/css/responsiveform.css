@@ -1,0 +1,136 @@
+/*
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+*/
+/* 
+    Created on : Mar 30, 2015, 11:15:42 AM
+    Author     : 000000000000
+*/
+
+* {
+/* With these codes padding and border does not increase it's width and gives intuitive style.*/
+
+-webkit-box-sizing: border-box;
+-moz-box-sizing: border-box;
+box-sizing: border-box;
+}
+.boxs{  
+ 
+    width: 32%;
+    display:inline-block;
+    margin:0 0 6px;
+    vertical-align: middle;
+}
+
+
+.boxs input[type=text]{
+     margin-top: 5px;
+  width: 90%;
+  padding: 0.4em 0.5em;
+  border-radius: 0.4em;
+  border: 1px solid #efefef;
+  background: #efefef;
+  vertical-align: middle;
+  font-size: 0.9em;
+    
+}
+.boxss{
+    padding: 10px;
+    border-radius:5px;
+    height: 26px;
+}
+.sp_box{
+     margin-top: -6.5px !important;
+}
+.boxs-1{
+    
+    padding: 6px;
+    vertical-align: top;
+   
+}
+
+.task {
+    
+    margin-top:20px !important;
+}
+
+.boxs-1 input[type="text"]
+{
+    background: none repeat scroll 0 0 #efefef;
+    border: 1px solid #efefef;
+    border-radius: 0.4em;
+    font-size: 0.9em;
+    padding: 0.4em 0.5em 2px;
+    vertical-align: super;
+    width: 100%;   
+}
+.sp_font{
+    font-size: 1.2em !important;
+}
+.sp_font_pre{
+    font-size: 0.9em !important;
+}
+.boxss label{
+ 
+   vertical-align: middle;
+
+}
+div#envelope{
+width: 100% !important;
+
+}
+form.mine{
+width:100%;
+
+}
+
+
+/* Makes responsive fields. Sets size and field alignment.*/
+input.mine[type=text]{
+
+ margin-top: 5px;
+  width: 50%;
+  padding: 0.4em 0.5em;
+  border-radius: 0.4em;
+  border: 1px solid #efefef;
+  background: #efefef;
+  vertical-align: middle;
+  font-size: 0.9em;
+}
+input.mine[type=submit]
+{
+margin-bottom: 20px;
+width:100%;
+padding: 15px;
+border-radius:5px;
+border:1px solid #EFEFEF;
+background-color: #4180C5;
+color: aliceblue;
+font-size:15px;
+cursor:pointer;
+}
+#submit:hover
+{
+background-color: black;
+}
+textarea.mine{
+width:100%;
+padding: 15px;
+margin-top: 10px;
+border:1px solid #7ac9b7;
+border-radius:5px;
+margin-bottom: 20px;
+resize:none;
+}
+input.mine[type=text]:focus,textarea:focus {
+border-color: #4697e4;
+}
+
+label.mie{
+    
+    vertical-align: middle;
+}
+input.cidz[type=text]{
+    color: #666;
+}

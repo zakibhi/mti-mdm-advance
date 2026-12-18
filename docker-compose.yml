@@ -1,0 +1,45 @@
+# MTI Advanced MDM + PostgreSQL — local/demo stack.
+# WARNING: change every "change-me" value before any non-local use.
+# Demo login admin/admin123 must be changed (MDM_ADMIN_PASSWORD below).
+# In production, MDM shares one PostgreSQL database with MDC/UDIL (schema mdm);
+# drop the db service and point DB_URL at the shared database instead.
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: mdc
+      POSTGRES_USER: mdc
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-change-me}
+    volumes:
+      - mdm-advance-db:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U mdc -d mdc"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  mdm-advance:
+    build: .
+    image: mti/mdm-advance:1.0.0
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      PORT: 18082
+      DB_URL: jdbc:postgresql://db:5432/mdc
+      DB_USER: mdc
+      DB_PASSWORD: ${DB_PASSWORD:-change-me}
+      MDM_ENCRYPTION_KEY: ${MDM_ENCRYPTION_KEY:-change-me-long-random-keep-stable}
+      MDM_ADMIN_PASSWORD: ${MDM_ADMIN_PASSWORD:-admin123}
+      UDIL_DEFAULT_URL: ${UDIL_DEFAULT_URL:-http://host.docker.internal:18081/api}
+      UDIL_USERNAME: ${UDIL_USERNAME:-udil}
+      UDIL_PASSWORD: ${UDIL_PASSWORD:-change-me}
+      UDIL_CODE: ${UDIL_CODE:-change-me}
+    ports:
+      - "18082:18082"
+    restart: unless-stopped
+
+volumes:
+  mdm-advance-db: {}

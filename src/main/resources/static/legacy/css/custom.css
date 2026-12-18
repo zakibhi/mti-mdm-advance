@@ -1,0 +1,229 @@
+/* 
+    Document   : custome
+    Created on : Dec 23, 2014, 12:41:42 PM
+    Author     : Attari
+    Description:
+        Purpose of the stylesheet follows.
+*/
+
+   .blue_color{
+        color: #000000 !important;
+        font-weight: bold !important;
+        font-size: 11px !important;
+    }
+    .sub_script{
+       font-size:7px;
+    }
+    
+    .dp_unit{
+         font-size:10px;
+    }
+    .click_disable{
+         cursor: url('../images/icons/web-app/24/disable_icon.png'), auto;
+    }
+     .click_disabled{
+         opacity: 0.4;
+         cursor: url('../images/icons/web-app/24/disable_icon.png'), auto;
+    }
+   .click_enable{
+         cursor: pointer;
+    }
+    .more_img{
+        background:url("../images/icons/fugue/more.png") no-repeat left;
+        color:#333;
+    }
+    .range_calndr{
+        background:url("../images/icons/fugue/calendar-day.png") no-repeat left;
+        color:#333;
+        height: 15px;
+        width: 2em;
+    }
+    .more_top{
+        font-size: 10px;
+        margin-left: 15px;
+        font-style: italic;
+    }
+    .cal_date{
+        display: block;
+    }
+    .white_textfield{
+        background-color: white !important;
+        border: 1px solid #efefef !important;
+    }
+    #header-bg {
+        background: white url(../images/old-browsers-bg/status-bar-bg.png) repeat-x;
+	background: -moz-linear-gradient(top, white, #dadada 6%, white 92%, #cfcfcf);
+	background: -webkit-gradient(linear, 0% 0%, 0% 100%, from(white), to(#cfcfcf), color-stop(.05, #dadada), color-stop(.92, white));
+	
+        -webkit-background-size: 100% 100%;
+	-moz-background-size: 100% 100%;
+	-o-background-size: 100% 100%;
+	background-size: 100% 100%;
+        height: 63px;
+    }
+    .logo_text_pesco{
+        font-size: 26px;
+        font-family: "Times New Roman";
+        height: 63px;
+        vertical-align: middle;
+        position: absolute;
+        top: 23px;
+        color:#201669;
+    }
+    .logo_text{
+        font-size: 26px;
+        font-family: "Times New Roman";
+        height: 63px;
+        vertical-align: middle;
+        position: absolute;
+        top: 19px;
+        color:#201669;
+    }
+    .force-red{
+        background: #790000 url(../images/old-browsers-bg/button-red-bg.png) repeat-x top !important;
+        background: -moz-linear-gradient(
+            top,
+            #ca3535,
+            #790000
+            )  !important;
+        background: -webkit-gradient(
+            linear,
+            left top, left bottom,
+            from(#ca3535),
+            to(#790000)
+        )  !important;
+        
+    }
+    .center_reports{
+        background: white url(../images/old-browsers-bg/status-bar-bg.png) repeat-x;
+	-webkit-background-size: 100% 100%;
+	-moz-background-size: 100% 100%;
+	-o-background-size: 100% 100%;
+	background-size: 100% 100%;
+	background: -moz-linear-gradient(top, white, #dadada 6%, white 92%, #cfcfcf);
+	background: -webkit-gradient(linear, 0% 0%, 0% 100%, from(white), to(#cfcfcf), color-stop(.05, #dadada), color-stop(.92, white));
+	
+    }
+    .no-data-found{
+        background: white url(../images/icons/fugue/exclamation-diamond.png) no-repeat;
+    }
+    .special-padding li{
+        padding:0.25em 0.5em !important;
+    }
+    .step_sucess{
+         background: url(../images/icons/fugue/checkg.png) no-repeat;
+    }
+    .step_loading{
+         background: url(../images/info-loader-old.gif) no-repeat;
+    }
+    .step_pending{
+         background: url(../images/icons/fugue/opaque.png) no-repeat;
+    }
+    .step_failure{
+         background: url(../images/icons/fugue/cross-circle.png) no-repeat;
+    }
+    .mfzt{
+        display: none;
+    }
+    .pin_hide{
+        display: none;
+    }
+    .highlighter a:hover{
+        background-color: #cccccc;
+        -moz-border-radius: 0.25em;
+        -webkit-border-radius: 0.25em;
+        -webkit-background-clip: padding-box;
+        border-radius: 0.25em;
+    }
+    .sp_dropdown{
+        max-width: 13em !important;
+        text-align: left !important;
+    }
+ .heading_tab{
+        background: #28706c;
+        background: -moz-linear-gradient(center top , white, #559894 4%, #063f3c) repeat scroll 0 0 rgba(0, 0, 0, 0);
+        background: -webkit-gradient(
+            linear,
+            left top, left bottom,
+            from(white),
+            to(#28706c),
+            color-stop(0.05, #83c2be)
+            );
+        color: #ffffff;
+        font-size: 21px;
+        height: auto;
+        letter-spacing: 3px;
+        padding: 5px;
+        text-align: center;
+        vertical-align: middle;
+        width: 100%;
+        border-radius: 6px;
+        margin-top:-17px;
+    }
+    .big_red{
+        color:red;
+        font-size: 18px;
+    }
+    /* Tab Content - menucool.com */
+    ul.tabs1
+    {
+        padding: 6px 0;
+        font-size: 0;
+        margin:0;
+        list-style-type: none;
+        text-align: center; /*set to left, center, or right to align the tabs as desired*/
+    }
+
+    ul.tabs1 li
+    {
+        display: inline;
+        margin: 0;
+        margin-right:4px; /*distance between tabs*/
+    }
+
+    ul.tabs1 li a
+    {
+        font: normal 12px Verdana;
+        text-decoration: none;
+        position: relative;
+        padding: 6px 14px;
+        border: 1px solid #B7B7B7;
+        color: #000;
+    /*    background: rgba(0, 0, 0, 0) -moz-linear-gradient(center top , white, #72c6e4 4%, #0c5fa5) repeat scroll 0 0;
+        background: #088a8a;*/
+        border-radius: 3px 3px 0 0;
+        outline:none;
+        font-weight: bold;
+    }
+
+    ul.tabs1 li a:visited
+    {
+        color: #000;
+    }
+
+    ul.tabs1 li a:hover
+    {
+        background:White url(tabbg.gif) repeat-x 0 0;
+    }
+
+    ul.tabs1 li.selected a, ul.tabs1 li.selected a:hover
+    {
+        position: relative;
+        top: 0px;
+        font-weight:bold;
+        background: white url(tabbg.gif) 0 0 repeat-x;
+        border-bottom-color: white;
+    }
+
+
+    ul.tabs1 li.selected a:hover
+    {
+        text-decoration: none;
+    }
+
+
+    div.tabcontents1
+    {
+        border-top: 1px solid #B7B7B7; padding:30px 16px;
+
+    }

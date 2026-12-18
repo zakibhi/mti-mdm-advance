@@ -1,0 +1,79 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<title>MTI Galaxy — AMR~CIS / MDM</title>
+<link rel="stylesheet" href="/legacy/css/reset.css">
+<link rel="stylesheet" href="/legacy/css/common.css">
+<link rel="stylesheet" href="/legacy/css/form.css">
+<link rel="stylesheet" href="/legacy/css/standard-alt.css">
+<link rel="stylesheet" href="/legacy/css/table.css">
+<link rel="stylesheet" href="/legacy/css/table_rep.css">
+<link rel="stylesheet" href="/legacy/css/table_critical.css">
+<link rel="stylesheet" href="/legacy/css/table_mute.css">
+<link rel="stylesheet" href="/legacy/css/simple-lists.css">
+<link rel="stylesheet" href="/legacy/css/custom.css">
+<link rel="stylesheet" href="/legacy/css/pmt.css">
+<link rel="stylesheet" href="/app.css"></head><body>
+<div id="login" class="old-login">
+  <div class="main_header">Smart Tool for Energy Management</div>
+  <div class="info"></div>
+  <div class="logo_panel"></div>
+  <div class="login_panel">
+    <div class="headings">Login</div>
+    <table class="login-table"><tr>
+      <td><label>Login Code</label><input id="loginCode" value="1001"></td><td><label>Username</label><input id="u" value="admin"></td>
+      <td><label>Password</label><input id="p" type="password" value="admin123" onkeydown="if(event.key==='Enter')login()"></td>
+    </tr></table>
+    <div id="loginErr" class="error"></div>
+    <div class="login_button"><input type="button" value="Login" onclick="login()"></div>
+  </div>
+  <div class="footer_holder"><span class="logo_small"></span><span class="copy-right">MicroTech Industries (MTI) — MTI Galaxy</span></div>
+</div>
+<div id="app" class="hidden">
+  <div id="header">
+    <div class="server-info">
+      <span class="pill">Welcome <b id="welcomeUser"></b></span>
+      <span class="pill">AMR~CIS Ver <b>MDM Advance</b></span>
+      <span class="pill">About-US</span>
+      <span class="pill force-red" onclick="logout()">LOGOUT</span>
+    </div>
+    <div id="header-bg">
+      <img class="company-logo" src="/legacy/images/general/mti-logo.png" alt="MTI">
+      <span class="logo_text">MTI Galaxy — Smart Tool for Energy Management</span>
+    </div>
+    <div id="sub-nav">
+      <nav id="nav"></nav>
+      <div class="sub-search">Search By
+        <input id="globalQ" placeholder="MSN / Reference / Name" onkeydown="if(event.key==='Enter')globalSearch()">
+        <button class="search-btn" onclick="globalSearch()">Search</button>
+      </div>
+    </div>
+    <div id="status-bar">
+      <span id="crumb">Home</span>
+      <span class="status-right"><span id="udilBadge"></span>
+      <a href="#" onclick="refresh();return false">Refresh</a> |
+      <span id="userChip"></span></span>
+    </div>
+  </div>
+  <div id="panes">
+    <div id="resources" class="pane">
+      <div class="pane-head"><span class="button">Actions</span> Hierarchy</div>
+      <div id="main_cus"><div class="disco-root">DISCO</div><div id="treePane">Loading…</div></div>
+    </div>
+    <div id="filters" class="pane">
+      <div class="pane-head"><span class="button">List By</span> Consumers</div>
+      <div id="consumerPane">Loading…</div>
+    </div>
+    <div id="reports" class="pane center_reports">
+      <div id="menu_info_bar"><span id="title">Dashboard</span></div>
+      <div id="reports_data"><section id="content"></section></div>
+    </div>
+    <div id="critical_alarms" class="pane">
+      <div class="pane-head critical-head">Critical Alarms</div>
+      <div id="alarmPane">Loading…</div>
+    </div>
+  </div>
+  <div class="dpz"><span>MTI Galaxy — Advanced MDM (latest backend • new database • old view)</span>
+    <img src="/legacy/images/general/mti-logo.png" alt="MTI"></div>
+</div>
+<div id="modal" class="modal hidden"><div class="modal-card"><div class="modal-head"><h3 id="modalTitle"></h3><button class="icon" onclick="closeModal()">✕</button></div><div id="modalBody"></div></div></div>
+<div id="toast"></div>
+<script src="/app.js"></script></body></html>

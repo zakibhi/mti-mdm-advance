@@ -1,0 +1,13 @@
+.heading3 {
+    color: #3399cc;
+    font-size: 1.25em;
+    line-height: 1.267em;
+    font-weight: bold;
+}
+ul.arbo li .tranformer-icon ,
+ul.arbo li .non-amr-meter{
+    padding-left: 26px;
+    background-repeat: no-repeat;
+}
+ul.arbo li .non-amr-meter { background-image: url(../images/icons/fugue/non-amr-meter.png); color:black }
+ul.arbo li .tranformer-icon { background-image: url(../images/transformer.png); color:#666 }

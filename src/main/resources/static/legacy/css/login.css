@@ -1,0 +1,228 @@
+/* 
+    Document   : login
+    Created on : Jul 2, 2012, 12:31:56 PM
+    Author     : Attari (www.mtilimited.com)
+    Description:
+        Purpose of the stylesheet follows.
+*/
+
+body{
+ background:url(../images/login/stars.png) repeat;
+ margin:0px;
+}
+#holder{
+	opacity:0;
+	filter: alpha(opacity = 0);	
+}
+.content{
+	position:absolute;
+ 	 background:url(../images/login/galaxy.jpg) no-repeat center center fixed;
+	-webkit-background-size: cover;
+	-moz-background-size: cover;
+	-o-background-size: cover;
+	 background-size: cover; 
+	 overflow:auto;
+	 top:35%;
+	 left:35%;
+	 width:172px;
+	 height:63px;
+	 font-family:Arial, Helvetica, sans-serif;
+	 color:#FFF;
+}
+.info{
+	position:relative;
+	border-top:3px solid;
+	border-bottom:3px solid;
+	border-color:#813500;
+	top:60%;;
+	background:#000;
+	width:100%;
+	height:163px;
+	opacity:0.5;
+	filter: alpha(opacity = 50);   
+}
+.login_panel{
+        display: inline-block;
+	position:absolute;
+	background:url(../images/login/login.jpg) no-repeat;
+	top:59%;
+        right:0;
+	width: 385px;
+	height:150px;
+	padding-left:25px;
+	margin-top:17px;
+	margin-right:5%;
+	}
+.logo_panel{
+        display: inline-block;
+	position:absolute;
+	background:url(../images/login/logo.png) no-repeat;
+	top:60%;
+	width:426px;
+	height:163px;
+	padding-left:25px;
+	margin-top:3px;
+	margin-left:3%;
+	}
+.footer_holder{
+        position: absolute;
+        width:100%;
+        height: 63px;
+        margin-top:185px;
+        top:60%;
+        }
+.copy-right{
+        display: inline;
+	position:relative;
+	float: right;
+	padding-right:7%;
+	font-size:12px;
+        margin-top: 18px;
+	}
+.logo_small{
+        display: inline-block;
+	position:relative;
+        width: 145px;
+        height: 60px;
+	background:url(../images/general/mti-logo.png) no-repeat;
+	margin-left:4%;
+	color:#FFF;
+	}
+.headings{
+	font-size:18px;	
+	font-weight:bold;
+}
+.main_header{
+	width:100%;
+	height:41px;
+	float:right;
+	text-align:right;
+	color:#FFF;	
+	font-weight:bold;
+	margin-right:5%;
+	margin-top:15px;
+}
+.sub-headings{
+	font-size:12px;	
+}
+input{
+    
+	height:22px;
+	width:100px;
+        behavior: url(border-radius.htc);
+	border-radius:5px;
+	border: 1px solid #444444;
+	color: #666666;
+	padding: 2px 5px;
+	font-size:12px;
+}
+.login_button{
+	padding-top:10px;
+	float:right;
+	margin-right:25px;
+}
+
+.separator{
+margin-top:5px;	
+}
+.login_button input{
+	width:55px;
+	height:26px;
+	background-image:-moz-linear-gradient(bottom, rgb(153,153,153) 41%, rgb(242,242,242) 72%);
+	background-image:-webkit-linear-gradient(bottom, rgb(153,153,153) 41%, rgb(242,242,242) 72%);
+	background-image:-o-linear-gradient(bottom, rgb(153,153,153) 41%, rgb(242,242,242) 72%);
+	background-image:linear-gradient(bottom, rgb(153,153,153) 41%, rgb(242,242,242) 72%);
+	font-family:Arial, Helvetica, sans-serif;
+	font-weight:bold;
+	font-size:11px;
+	color: #000;	
+}
+.login_button input:hover{
+       
+       
+	background-image:-moz-linear-gradient(bottom, rgb(153,153,153) 26%, rgb(242,242,242) 72%);
+	background-image:-webkit-linear-gradient(bottom, rgb(153,153,153) 26%, rgb(242,242,242) 72%);
+	background-image:-o-linear-gradient(bottom, rgb(153,153,153) 26%, rgb(242,242,242) 72%);
+	background-image:linear-gradient(bottom, rgb(153,153,153) 26%, rgb(242,242,242) 72%);
+	font-weight:bold;
+	cursor:pointer;
+}
+.error{
+    font-size: 11px;
+    color: #FF0000;
+}.success{
+    font-size: 11px;
+    color: green;
+}
+
+a{
+    text-decoration: none;
+    color:#FFF;
+}
+
+
+/*  Sharjeel-- Forget Password Div */
+#forget_pass{
+  text-decoration: underline;
+    font-size:12px;
+    cursor: pointer;
+}
+
+.forgot_pass{
+    
+    padding-top: 20px;
+    
+}
+
+.forget_panel{
+    display: none;
+    
+}
+.forget_code{
+    display: none;
+    
+}
+.newpass_panel{
+    display: none;
+    
+}
+.forget_button{
+    	padding-top:10px;
+	
+	margin-right:5px;
+
+   
+}
+
+.forget_button input{
+	width:55px;
+	height:26px;
+	background-image:-moz-linear-gradient(bottom, rgb(153,153,153) 41%, rgb(242,242,242) 72%);
+	background-image:-webkit-linear-gradient(bottom, rgb(153,153,153) 41%, rgb(242,242,242) 72%);
+	background-image:-o-linear-gradient(bottom, rgb(153,153,153) 41%, rgb(242,242,242) 72%);
+	background-image:linear-gradient(bottom, rgb(153,153,153) 41%, rgb(242,242,242) 72%);
+	font-family:Arial, Helvetica, sans-serif;
+	font-weight:bold;
+	font-size:11px;
+	color: #000;	
+         width: 130px !important;
+}
+.x-input{
+    
+   width:180px !important;
+}
+.loadings
+{
+   
+  display: none;
+   padding-top:10px;
+   margin-left: 60px;
+    
+}
+
+@media (max-width:800px){
+    #baner_img{
+        width: 13em !important;
+        margin-top: 0% !important;
+    }
+}   

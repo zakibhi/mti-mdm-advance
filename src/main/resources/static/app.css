@@ -1,0 +1,228 @@
+/* OLD amr_cis view — colors/positions/style per docs/study/06-frontend-style-spec.md
+   Backend/functionality/database latest; only view is old. */
+*{box-sizing:border-box}
+body{margin:0;font-family:Verdana,Geneva,Arial,sans-serif;font-size:12px;color:#333;background:#fff}
+.hidden{display:none!important}
+a{color:#3399cc;text-decoration:none}a:hover{text-decoration:underline}
+button,.button{background:linear-gradient(to bottom,#fff 0,#72c6e4 4%,#0c5fa5 100%);color:#fff;border:1px solid #0c5fa5;border-radius:3px;padding:3px 10px;font-family:Verdana;font-size:11px;font-weight:bold;cursor:pointer}
+button:hover{background:linear-gradient(to bottom,#fff 0,#2bcef3 4%,#057fdb 100%)}
+button.primary{background:linear-gradient(to bottom,#fff 0,#72c6e4 4%,#0c5fa5 100%);color:#fff}
+button.danger{background:linear-gradient(to bottom,#ca3535,#790000);border-color:#790000;color:#fff}
+button.big{padding:6px 18px}
+input,select,textarea{border:1px solid #89bad3;border-radius:2px;padding:3px 5px;font-family:Verdana;font-size:12px;color:#333;background:#fff}
+input:focus,select:focus,textarea:focus{border-color:#3399cc;outline:none}
+label{display:block;font-size:11px;font-weight:bold;color:#333;margin:6px 0}label input,label select,label textarea{display:block;width:100%;margin-top:2px;font-weight:normal}
+.err,.error{color:#FF0000;font-size:11px;min-height:14px}.muted{color:#808080;font-size:11px}
+
+/* ---- OLD LOGIN (login.css positions) ---- */
+.old-login{position:fixed;inset:0;background:url(/legacy/images/login/galaxy.jpg) no-repeat center center fixed;background-size:cover;font-family:Arial,Helvetica,sans-serif;color:#FFF;overflow:auto}
+.old-login .main_header{width:100%;height:41px;text-align:right;color:#FFF;font-weight:bold;padding:15px 5% 0 0;font-size:18px}
+.old-login .info{position:absolute;top:60%;border-top:3px solid #813500;border-bottom:3px solid #813500;background:#000;width:100%;height:163px;opacity:.5}
+.old-login .logo_panel{position:absolute;background:url(/legacy/images/login/logo.png) no-repeat;top:60%;width:426px;height:163px;margin:3px 0 0 3%}
+.old-login .login_panel{position:absolute;top:59%;right:0;width:540px;min-height:150px;padding-left:25px;margin:17px 5% 0 0;color:#FFF}
+.old-login .headings{font-size:18px;font-weight:bold}
+.old-login .login-table td{padding-right:12px}.old-login label{color:#FFF}
+.old-login input{height:22px;width:150px;border-radius:5px;border:1px solid #444;color:#666;padding:2px 5px;font-size:12px}
+.old-login .login_button{padding-top:10px;float:right;margin-right:25px}
+.old-login .login_button input{width:55px;height:26px;background:linear-gradient(to bottom,rgb(242,242,242) 28%,rgb(153,153,153) 59%);font-weight:bold;font-size:11px;color:#000;cursor:pointer}
+.old-login .sub-headings{font-size:11px;clear:both;padding-top:8px}
+.old-login .footer_holder{position:absolute;width:100%;height:63px;top:60%;margin-top:185px}
+.old-login .logo_small{display:inline-block;width:145px;height:60px;background:url(/legacy/images/general/mti-logo.png) no-repeat;margin-left:4%}
+.old-login .copy-right{float:right;padding-right:7%;font-size:12px;margin-top:18px;color:#FFF}
+
+/* ---- OLD SHELL ---- */
+#header{position:relative}
+.server-info{position:absolute;top:4px;right:8px;z-index:5;text-transform:uppercase;color:#666;font-size:10px}
+.server-info .pill{display:inline-block;color:#fff;background:linear-gradient(to bottom,#858d95,#46505b 50%,#38424d 50%,#1c2733);padding:2px 12px;margin-left:6px;border-radius:2px}
+.server-info .pill b{color:#f7ef6d}
+.server-info .force-red{background:linear-gradient(to bottom,#ca3535,#790000);cursor:pointer;font-weight:bold}
+#header-bg{height:63px;background:linear-gradient(to bottom,#fff 0,#dadada 6%,#fff 92%,#cfcfcf 100%);box-shadow:inset 0 0 8px rgba(0,0,0,.5);position:relative}
+.company-logo{width:120px;height:60px;object-fit:contain;padding:0 15px;vertical-align:middle}
+.logo_text{font-family:"Times New Roman",serif;font-size:26px;color:#201669;position:absolute;top:19px}
+#sub-nav{height:32px;background:linear-gradient(to bottom,#303135 0,#3c3d42 6%,#404447 18%,#34383b 50%,#25292c 50%,#1a1b1f 63%,#000 100%);border-top:1px solid #ff6500;border-bottom:1px solid #ff6500;display:flex;align-items:stretch}
+#nav{display:flex;flex:1;overflow:visible}
+.nav-group{position:relative}
+.nav-group>span{display:block;color:#fff;font-weight:bold;font-size:11px;padding:9px 12px;cursor:pointer;white-space:nowrap}
+.nav-group:hover>span,.nav-group.active>span{background:linear-gradient(to bottom,#6dc0e5,#057fdb);box-shadow:inset 0 0 0 1px #cbe9f7}
+.nav-drop{display:none;position:absolute;top:32px;left:0;background:#fff;border:1px solid #999;min-width:220px;z-index:100;box-shadow:2px 2px 6px rgba(0,0,0,.4)}
+.nav-group:hover .nav-drop{display:block}
+.nav-drop button{display:block;width:100%;text-align:left;background:#fff;color:#333;border:0;border-bottom:1px dotted #ccc;border-radius:0;padding:6px 10px;font-weight:normal}
+.nav-drop button:hover{background:#d1e5ef;color:#000}
+.nav-drop button.active{background:linear-gradient(to bottom,#65c2f4 4%,#1e3978);color:#fff;font-weight:bold}
+.sub-search{color:#fff;font-size:11px;display:flex;align-items:center;gap:5px;padding-right:8px;white-space:nowrap}
+.sub-search input{width:200px;height:20px}
+#status-bar{height:39px;line-height:38px;background:linear-gradient(to bottom,#fff 0,#dadada 6%,#fff 92%,#cfcfcf 100%);border-bottom:1px solid #969696;color:#7b7b7b;padding:0 10px;display:flex;justify-content:space-between}
+#crumb{font-weight:bold;color:#333}
+.status-right{font-size:11px}
+#udilBadge{font-weight:bold;color:#194a19;margin-right:10px}
+#panes{display:flex;height:calc(100vh - 63px - 32px - 39px - 42px);min-height:480px}
+.pane{border:1px solid #BBB;padding:0;overflow:auto;background:#fff}
+#resources{width:212px;min-width:212px}
+#filters{width:200px;min-width:200px}
+#critical_alarms{width:241px;min-width:241px}
+#reports{flex:1;min-width:520px;overflow:hidden;background:linear-gradient(to bottom,#eef4f8,#fff)}
+.pane-head{background:linear-gradient(to bottom,#a4a4a4,#cccccc);color:#fff;font-weight:bold;padding:6px;font-size:11px;border-bottom:1px solid #999}
+.pane-head .button{padding:1px 6px;font-size:10px}
+.critical-head{background:linear-gradient(to bottom,#f95757,#b72222)}
+#main_cus{background:#fff;overflow:auto;padding:4px}
+.disco-root{background:#333787;color:#fff;font-weight:bold;padding:3px 6px}
+.tree-node{padding:2px 4px;cursor:pointer;white-space:nowrap}
+.tree-node:hover{background:#ccc}
+.tree-node .lvl{font-size:9px;font-weight:bold;color:#15116f}
+.consumer-row,.alarm-row{padding:4px 6px;border-bottom:1px dotted #ccc;cursor:pointer}
+.consumer-row:hover,.alarm-row:hover{background:#d1e5ef}
+.alarm-row.critical{background:#fef9f9;color:#7f0000}
+#menu_info_bar{background:linear-gradient(to bottom,#fff,#559894 4%,#063f3c);color:#fff;font-size:16px;letter-spacing:2px;padding:6px 12px;border-radius:0 0 6px 6px;margin:4px}
+#reports_data{overflow:auto;height:calc(100% - 44px);padding:6px 10px}
+.dpz{height:42px;background:linear-gradient(to bottom,#fff 0,#dadada 6%,#fff 92%,#cfcfcf 100%);border-top:1px solid #969696;color:#444;display:flex;justify-content:space-between;align-items:center;padding:0 12px;font-size:11px}
+.dpz img{width:108px;height:37px;object-fit:contain}
+
+/* ---- OLD CONTENT BLOCKS / TABLES ---- */
+.card{background:#fff;border:1px solid #b3b3b3;border-radius:4px;padding:10px;margin-bottom:10px;box-shadow:inset 0 1px 0 #fff}
+.card h3{background:linear-gradient(to bottom,#0babab,#045c5c);border:1px solid #008080;color:#fff;display:inline-block;padding:3px 14px;border-radius:3px;font-size:13px;margin:0 0 8px}
+.card h4{color:#3399cc;margin:8px 0 4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px}
+.kpi{font-size:24px;font-weight:bold;color:#201669}
+.toolbar{display:flex;gap:8px;flex-wrap:wrap;align-items:end;margin-bottom:8px}
+.toolbar>*{min-width:130px}.toolbar button{min-width:0}
+.tablewrap{overflow:auto;border:1px solid #999}
+table{width:100%;border-collapse:collapse;background:#fff}
+th{background:linear-gradient(to bottom,#0057af,#222078);color:#fff;font-size:11px;padding:4px 6px;text-align:left;white-space:nowrap;border:1px solid #3357af}
+td{padding:3px 6px;border:1px solid #ccc;font-size:11px;white-space:nowrap;background:#f2f2f2}
+tr:nth-child(even) td{background:#e6e6e6}
+tr:hover td{background:#d1e5ef}
+.pill{display:inline-block;padding:1px 7px;border:1px solid #3399cc;background:#dcebf2;color:#1e5774;font-weight:bold;font-size:10px;border-radius:2px}
+.pill.red{background:#fef9f9;border-color:#c00000;color:#7f0000}
+.pill.green{background:#e4eae4;border-color:#339933;color:#194a19}
+.pill.amber{background:#ffffcc;border-color:#c3c39e;color:#56563e}
+.tabs{display:flex;gap:2px;margin-bottom:8px;border-bottom:2px solid #1e3978}
+.tabs button{background:linear-gradient(to bottom,#e6e6e6,#cccccc);color:#333;border:1px solid #999;border-bottom:0;border-radius:4px 4px 0 0}
+.tabs button.active{background:linear-gradient(to bottom,#fff,#65c2f4 4%,#1e3978);color:#fff}
+.form-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0 14px}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.5);display:grid;place-items:center;z-index:999980}
+.modal-card{background:#fff;width:min(760px,94vw);max-height:92vh;overflow:auto;border:2px solid #201669;border-radius:4px;padding:14px}
+.modal-head{display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid #ff6500;margin-bottom:8px}
+.modal-head h3{color:#201669;margin:4px 0}
+#toast{position:fixed;right:18px;bottom:18px;background:#ffffcc;border:1px solid #c3c39e;color:#56563e;padding:10px 14px;opacity:0;transition:.25s;z-index:999999;max-width:520px;font-weight:bold}
+#toast.show{opacity:1}
+.bar-row{display:grid;grid-template-columns:90px 1fr 70px;gap:8px;align-items:center;margin:4px 0;font-size:11px}
+.bar{height:12px;background:#e6e6e6;border:1px solid #999}
+.bar i{display:block;height:100%;background:linear-gradient(to bottom,#72c6e4,#0c5fa5)}
+.tree{line-height:1.9}.tree .lvl{color:#15116f;font-weight:bold;font-size:9px}
+pre{background:#f2f2f2;border:1px solid #ccc;padding:8px;overflow:auto;font-size:11px}
+
+/* ============================================================
+   POLISH LAYER (2026-12-17) — user: "frontend same, thora sa
+   styling better karo, view acha ho jaye ga"
+   PITC-approved old structure UNCHANGED: same positions, same
+   layout, same colors (blue #0c5fa5/#3399cc, orange #ff6500,
+   black sub-nav, teal headings, Verdana). Only refinement:
+   spacing, alignment, soft shadows, hover/focus states,
+   table readability, form polish, responsive stacking.
+   ============================================================ */
+:root{--old-blue:#0c5fa5;--old-link:#3399cc;--old-orange:#ff6500;--old-ink:#201669;
+  --soft-shadow:0 1px 3px rgba(32,22,105,.14),0 4px 14px rgba(0,0,0,.07);
+  --focus-ring:0 0 0 3px rgba(51,153,204,.28)}
+html{scroll-behavior:smooth}
+body{line-height:1.45;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+::selection{background:#d1e5ef;color:#201669}
+*::-webkit-scrollbar{width:10px;height:10px}
+*::-webkit-scrollbar-track{background:#eef4f8}
+*::-webkit-scrollbar-thumb{background:#a9c6d8;border-radius:6px;border:2px solid #eef4f8}
+*::-webkit-scrollbar-thumb:hover{background:#72c6e4}
+
+/* buttons: same gradient, cleaner edge + feedback */
+button,.button{border-radius:4px;padding:4px 12px;box-shadow:0 1px 2px rgba(12,95,165,.35),inset 0 1px 0 rgba(255,255,255,.55);
+  transition:filter .15s ease,box-shadow .15s ease,transform .05s ease}
+button:hover,.button:hover{filter:brightness(1.07);box-shadow:0 2px 6px rgba(12,95,165,.4),inset 0 1px 0 rgba(255,255,255,.55)}
+button:active{transform:translateY(1px);box-shadow:0 0 1px rgba(12,95,165,.4)}
+button:focus-visible,.button:focus-visible,a:focus-visible{outline:2px solid var(--old-orange);outline-offset:1px}
+button:disabled{opacity:.55;cursor:not-allowed;filter:grayscale(.3)}
+
+/* forms: same border color, softer radius + clear focus */
+input,select,textarea{border-radius:4px;padding:5px 7px;transition:border-color .15s ease,box-shadow .15s ease}
+input:hover,select:hover,textarea:hover{border-color:#5da9cf}
+input:focus,select:focus,textarea:focus{border-color:var(--old-link);box-shadow:var(--focus-ring);outline:none}
+label{margin:8px 0 2px;letter-spacing:.1px}
+label input,label select,label textarea{margin-top:3px}
+.form-grid{gap:2px 16px}
+.toolbar{gap:10px;margin-bottom:10px}
+
+/* header / nav / status: same heights & colors, crisper separation */
+#header-bg{box-shadow:inset 0 0 8px rgba(0,0,0,.35),0 1px 4px rgba(0,0,0,.18)}
+.logo_text{letter-spacing:.3px;text-shadow:0 1px 0 #fff}
+.server-info .pill{border-radius:3px;box-shadow:0 1px 3px rgba(0,0,0,.3);padding:3px 12px}
+.nav-group>span{transition:background .15s ease}
+.nav-drop{border-radius:0 0 6px 6px;box-shadow:0 8px 20px rgba(0,0,0,.28);overflow:hidden}
+.nav-drop button{padding:7px 12px;transition:background .12s ease}
+.sub-search input{height:22px;border-radius:4px}
+#status-bar{box-shadow:0 1px 4px rgba(0,0,0,.12);padding:0 12px}
+.dpz{box-shadow:0 -1px 4px rgba(0,0,0,.1)}
+
+/* panes: same widths/positions, softer inner separation */
+.pane{border-color:#c4cdd4}
+.pane-head{padding:7px 8px;letter-spacing:.3px;box-shadow:inset 0 1px 0 rgba(255,255,255,.5)}
+#main_cus{padding:6px}
+.disco-root{border-radius:3px;padding:5px 8px;margin-bottom:4px}
+.tree-node{border-radius:3px;padding:3px 6px;transition:background .12s ease}
+.tree-node:hover{background:#d1e5ef}
+.consumer-row,.alarm-row{padding:6px 8px;transition:background .12s ease}
+#menu_info_bar{box-shadow:var(--soft-shadow);padding:8px 14px;margin:6px 6px 2px}
+#reports_data{padding:10px 12px}
+
+/* cards / KPI: same teal headings, gentle lift */
+.card{border-color:#c4cdd4;border-radius:6px;padding:12px 14px;margin-bottom:12px;box-shadow:var(--soft-shadow)}
+.card h3{border-radius:4px;padding:4px 16px;box-shadow:0 1px 3px rgba(4,92,92,.4)}
+.grid{gap:10px}
+.kpi{letter-spacing:.2px}
+
+/* tables: same blue header & zebra, roomier + sticky header */
+.tablewrap{border-color:#b9c9d4;border-radius:6px;box-shadow:var(--soft-shadow)}
+th{padding:6px 8px;position:sticky;top:0;z-index:1}
+td{padding:5px 8px}
+tr{transition:background .1s ease}
+.pill{border-radius:10px;padding:2px 9px}
+
+/* tabs / modal / toast */
+.tabs{gap:3px}
+.tabs button{border-radius:6px 6px 0 0;padding:5px 14px;box-shadow:none}
+.modal{background:rgba(20,24,40,.55);backdrop-filter:blur(2px)}
+.modal-card{border-radius:8px;box-shadow:0 18px 48px rgba(0,0,0,.4);padding:16px 18px}
+.modal-head{padding-bottom:6px;margin-bottom:12px}
+#toast{border-radius:6px;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.bar{border-radius:6px;overflow:hidden}
+.bar i{border-radius:6px}
+pre{border-radius:6px}
+
+/* login: same galaxy/positions, inputs & button refined */
+.old-login .headings{text-shadow:0 1px 4px rgba(0,0,0,.6);margin-bottom:8px}
+.old-login input{height:26px;border-radius:6px;padding:3px 8px;box-shadow:inset 0 1px 3px rgba(0,0,0,.18)}
+.old-login input:focus{border-color:var(--old-orange);box-shadow:0 0 0 3px rgba(255,101,0,.35)}
+.old-login .login_button input{width:72px;height:30px;border-radius:6px;box-shadow:0 2px 8px rgba(0,0,0,.45)}
+.old-login .login_button input:hover{filter:brightness(1.08)}
+.old-login .sub-headings{opacity:.92;text-shadow:0 1px 3px rgba(0,0,0,.7)}
+
+/* responsive: desktop layout identical; small screens stack panes */
+@media (max-width:1180px){
+  #panes{flex-wrap:wrap;height:auto}
+  #resources,#filters{width:50%;min-width:0}
+  #reports{order:3;flex-basis:100%;min-width:0;min-height:60vh}
+  #critical_alarms{order:4;width:100%;min-width:0;max-height:260px}
+  .logo_text{font-size:20px;top:22px}
+  .sub-search input{width:130px}
+}
+@media (max-width:760px){
+  #resources,#filters{width:100%}
+  .server-info{display:none}
+  .logo_text{display:none}
+  #sub-nav{height:auto;flex-wrap:wrap}
+  .sub-search{padding:5px 8px}
+  .old-login .login_panel{width:94vw;right:3vw;padding-left:0}
+  .old-login .logo_panel{display:none}
+  .old-login .login-table td{display:block;padding:0 0 8px}
+  .old-login input{width:100%}
+  .form-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.old-login .login-table,.old-login .login-table td{background:transparent;border:0}
+.old-login .login-table label{color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.8);margin:0 0 4px}
