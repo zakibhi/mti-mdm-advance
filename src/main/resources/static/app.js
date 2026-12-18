@@ -141,7 +141,7 @@ async function operationScreen(m){
  content.innerHTML=`<div class="card"><h3>${TITLES[m]}</h3><p class="muted">The command is sent through the UDIL profile and stays pending until the meter connects to the MDC and confirms execution.</p>
  <div class="form-grid"><label>Meter MSN<select id="opMsn">${meters.rows.map(x=>`<option>${esc(x.msn)}</option>`).join('')}</select></label>
  <label>Service<select id="opService">${services.map(s=>`<option value="${s[0]}">${s[1]}</option>`).join('')}</select></label>
- <label>Relay (DCO=0 / RCO=1)<select id="relay_operate"><option value="0">0 - Disconnect</option><option value="1">1 - Reconnect</option></select></label>
+ <label>Relay (DCO=0 / RCO=1)<select id="relay_operate"><option value="0">Disconnect</option><option value="1">Reconnect</option></select></label>
  <label>Load Limit Import kW<input id="load_limit" type="number" value="5"></label>
  <label>Load Limit Export kW<input id="load_limit_export" type="number" value="3"></label>
  <label>Sampling Interval Minutes<input id="sampling_interval" type="number" value="15"></label>
@@ -213,7 +213,7 @@ function groupTab(t,btn){
   <label>N Group<select id="lgN">${d.n_groups.map(g=>`<option value="${g.id}">${esc(g.name)}</option>`).join('')}</select></label></div>
   <button class="primary" onclick="saveGroup('LOGIN')">Save Login Group</button>
   <h4>User Assignment</h4>${table(d.users,['id','login_code','username','full_name','role','login_group'])}
-  <div class="form-grid"><label>User<select id="assignUser">${d.users.map(u=>`<option value="${u.id}">${esc(u.login_code||'')} ${esc(u.username)}</option>`).join('')}</select></label>
+  <div class="form-grid"><label>User<select id="assignUser">${d.users.map(u=>`<option value="${u.id}">${esc(u.username)}</option>`).join('')}</select></label>
   <label>Login Group<select id="assignGroup">${d.login_groups.map(g=>`<option value="${g.id}">${esc(g.name)}</option>`).join('')}</select></label></div>
   <button class="primary" onclick="assignLoginGroup()">Assign to User</button>`}
 }
